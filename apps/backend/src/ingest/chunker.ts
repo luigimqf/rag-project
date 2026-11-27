@@ -19,7 +19,7 @@ export const chunkPages = (pages: string[], size = 1000, overlap = 200) => {
       if (content.length > 50) chunks.push({ page: i + 1, content });
 
       if (end >= text.length) break;
-      start = end - overlap;
+      start = Math.max(end - overlap, start + 1);
     }
   });
 
