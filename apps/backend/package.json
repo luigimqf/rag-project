@@ -4,7 +4,6 @@
   "description": "",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "cross-env NODE_ENV=development tsx watch src/server.ts",
     "start": "cross-env NODE_ENV=production node dist/server.js",
     "build": "tsc",
@@ -14,7 +13,10 @@
     "check:fix": "biome check --write .",
     "migration:generate": "npx drizzle-kit generate",
     "migration:migrate": "npx drizzle-kit migrate",
-    "ingest": "tsx src/scripts/ingest.ts"
+    "ingest": "tsx src/scripts/ingest.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
   },
   "keywords": [],
   "author": "",
@@ -23,9 +25,11 @@
     "@types/cors": "^2.8.19",
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
+    "@vitest/coverage-v8": "^5.1.1",
     "drizzle-kit": "1.0.0-rc.5",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^5.1.1"
   },
   "dependencies": {
     "@fastify/cors": "^11.4.1",

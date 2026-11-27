@@ -2,7 +2,6 @@ import { setupApp } from "./lib/app.js";
 import { env } from "./lib/env.js";
 
 // TODO:
-// Validação com Zod no controller- Validação com Zod no controller
 // Testes: o script test do backend é só exit 1. Testes unitários de reciprocalRankFusion, chunkPages e buildContext
 // Ingestão asincrona: rota para upload de arquivo com bullmq e redis para substituir script ingest
 // Reranker: Depois do RRF voce busca 40 candidatos e reordena ate os 8 finais
